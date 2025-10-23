@@ -86,7 +86,7 @@ mostrarMaxMin(lista);
 
 let a = "10" + 5;
 alert("resultado " + a); // EL SISTEMA LO RECONOCE COMO STRING Y SE JUNTAN LOS NUMEROS Y MUESTRA "10"
-alert("tipo de variable " + typeof a); //TYPE OF SIRVE PARA MOSTRAR QUE TIPO DE VARIABLE ES Y EN ESTE CASO MUESTRA "STRING"
+alert("tipo de variable, " + typeof a); //TYPE OF SIRVE PARA MOSTRAR QUE TIPO DE VARIABLE ES Y EN ESTE CASO MUESTRA "STRING"
 
 // EJERCICIO 2
 
